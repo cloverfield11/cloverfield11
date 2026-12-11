@@ -9,7 +9,7 @@ I build products end to end: database, backend, web and mobile, then I keep them
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**InkORA**](https://github.com/cloverfield11/inkora) | Production service desk: 12,900+ tickets, 51 users, web + native Android | Node.js, Express, MySQL, Kotlin, Jetpack Compose |
+| **InkORA** (private) | Production service desk: 12,900+ tickets, 51 users, web + native Android | Node.js, Express, MySQL, Kotlin, Jetpack Compose |
 | [**Mini-CRM**](https://github.com/cloverfield11/mini-crm) | CRM for a construction company with per-role row-level security and an audit trail | React 19, TypeScript, Vite, Supabase |
 | [**GraphQL API**](https://github.com/cloverfield11/test_task_1) | Code-first GraphQL API, one-command Docker launch with schema and seed data | NestJS, Prisma, PostgreSQL, Apollo |
 | [**AgentBase**](https://github.com/cloverfield11/AgentBase) | Collects company and contact data from public registries, exports JSON, Excel or ZIP | Node.js, Express |
