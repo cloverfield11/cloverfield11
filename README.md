@@ -1,34 +1,27 @@
-# Hello, World! 🌎
+# Hi, I'm Igor
 
-Welcome to my GitHub profile! I'm a passionate learner and a creative problem solver. Here, you'll find a collection of my projects, experiments, and collaborations.
+**Full-stack developer · Node.js · React · TypeScript · Kotlin**
+Based in Da Nang, Vietnam · open to remote work
 
-## About Me 👨‍💻
+I build products end to end: database, backend, web and mobile, then I keep them running in production. At work I am the sole developer of **InkORA**, a service desk that replaced my company's off-the-shelf system and cut the median time to close a ticket from 45 to 17 days.
 
-- 🔭 I’m currently working on improving my skills in node.js, sql, JavaScript, Python;
-- 🌱 I’m currently learning React Native;
-- 💬 Ask me about anything;
-- 📫 How to reach me: [mail](mailto:[me@cloverfield11.ru]) | [telegram](https://t.me/cloverfield11);
-- ⚡ Fun fact: I love tom yum;
+## Featured work
 
-## Languages and Tools 🛠️
+| Project | What it is | Stack |
+|---|---|---|
+| [**InkORA**](https://github.com/cloverfield11/inkora) | Production service desk: 12,900+ tickets, 51 users, web + native Android | Node.js, Express, MySQL, Kotlin, Jetpack Compose |
+| [**Mini-CRM**](https://github.com/cloverfield11/mini-crm) | CRM for a construction company with per-role row-level security and an audit trail | React 19, TypeScript, Vite, Supabase |
+| [**GraphQL API**](https://github.com/cloverfield11/test_task_1) | Code-first GraphQL API, one-command Docker launch with schema and seed data | NestJS, Prisma, PostgreSQL, Apollo |
+| [**AgentBase**](https://github.com/cloverfield11/AgentBase) | Collects company and contact data from public registries, exports JSON, Excel or ZIP | Node.js, Express |
+| [**wishbox-ios**](https://github.com/cloverfield11/wishbox-ios) | Runs x86_64 Linux binaries on iPhone | Swift, C, ARM64 |
 
-<p>
-  <img src="https://img.shields.io/badge/-HTML5-%23E44D27?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CSS3-%231572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Python-%233776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Node.js-%23339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/-React_Native-%2361DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Express.js-%23404d59?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/-jQuery-%230769AD?style=flat-square&logo=jquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/-MySQL-%2300f?style=flat-square&logo=mysql&logoColor=white" />
-</p>
+## Stack
 
-## Let's Connect! 🤝
+**Backend:** Node.js, Express, NestJS, REST, GraphQL, Prisma, MySQL, PostgreSQL
+**Frontend:** React, Next.js, TypeScript, Vite, Tailwind CSS
+**Mobile:** Kotlin, Jetpack Compose, Firebase Cloud Messaging
+**Ops:** Linux, PM2, Apache, Docker, Let's Encrypt, Git
 
-<p>
-  <a href="https://www.linkedin.com/in/cloverfield11/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/cloverfield11"><img src="https://img.shields.io/badge/-Twitter-%231DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a>
-</p>
+## Contact
 
-Thanks for stopping by! I'm always open to feedback and suggestions, so feel free to reach out. 🎉
+[LinkedIn](https://www.linkedin.com/in/cloverfield11) · gaponenko800@gmail.com
